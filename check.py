@@ -3,6 +3,6 @@ import sentence_transformers
 import chromadb
 import anthropic
 import streamlit
-im
+import dotenv
 
-print("all imports OK")
+
