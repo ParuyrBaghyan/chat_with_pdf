@@ -1,0 +1,5 @@
+pypdf ---- Read, extract, split, and manipulate PDF documents.
+sentence-transformers ---- Convert text into numerical vectors (embeddings).
+chromadb ---- Store and search embeddings.
+anthropic ---- Communicate with Anthropic's Claude AI models.
+streamlit ---- Build web interfaces using Python without needing React or traditional frontend development.
